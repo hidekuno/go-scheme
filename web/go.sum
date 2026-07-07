@@ -4,5 +4,5 @@ github.com/gorilla/sessions v1.2.1 h1:DHd3rPN5lE3Ts3D8rKkQ8x/0kqfeNmBAaiSi+o7Fsg
 github.com/gorilla/sessions v1.2.1/go.mod h1:dk2InVEVJ0sfLlnXv9EAgkf6ecYs/i80K/zI+bUmuGM=
 github.com/hidekuno/go-scheme/scheme v0.0.0-20210325085929-bc906ad70210 h1:OaqhJTYD7x50OiOuLBXh2ROZc7178wrk2+JCvplulBw=
 github.com/hidekuno/go-scheme/scheme v0.0.0-20210325085929-bc906ad70210/go.mod h1:SiKk1hfVljelBIkm1qqjSFRgwscYU2FPymQSY2wi7vs=
-golang.org/x/net v0.38.0 h1:vRMAPTMaeGqVhG5QyLJHqNDwecKTomGeqbnfZyKlBI8=
-golang.org/x/net v0.38.0/go.mod h1:ivrbrMbzFq5J41QOQh0siUuly180yBYtLp+CKbEaFx8=
+golang.org/x/net v0.55.0 h1:bcvxaJn3e1U6InsFWt1JUq1aSjnRxLzT2rtD2KfkDF8=
+golang.org/x/net v0.55.0/go.mod h1:L5U2KuzuOe1lY7Z+aWVIKK6qEeJXnXV9yzGA+WCHJww=
